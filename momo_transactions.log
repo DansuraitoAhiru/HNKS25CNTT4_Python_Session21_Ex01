@@ -1,0 +1,49 @@
+2026-06-11 21:39:49,436 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 21:39:50,710 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 21:39:52,540 - ERROR - InvalidAmountError: Attempted to process -1000 VND
+2026-06-11 21:39:59,857 - INFO - Deposit successful: +2000000 VND. Current Balance: 0
+2026-06-11 21:40:50,576 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 21:40:51,395 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 21:40:54,208 - ERROR - InvalidAmountError: Attempted to process -1000 VND
+2026-06-11 21:40:57,256 - INFO - Deposit successful: +2000000 VND. Current Balance: 2000000
+2026-06-11 21:41:15,073 - INFO - Deposit successful: +40000 VND. Current Balance: 2040000
+2026-06-11 21:41:22,513 - INFO - Deposit successful: +20000000 VND. Current Balance: 22040000
+2026-06-11 21:41:27,562 - INFO - System shutdown
+2026-06-11 22:20:42,444 - INFO - Deposit successful: +2000000 VND. Current Balance: 2000000
+2026-06-11 22:20:59,344 - INFO - Deposit successful: +300000 VND. Current Balance: 2300000
+2026-06-11 22:23:12,525 - INFO - Deposit successful: +300000 VND. Current Balance: 10300000
+2026-06-11 22:33:43,828 - INFO - Deposit successful: +20000 VND. Current Balance: 10020000
+2026-06-11 22:33:54,505 - INFO - Deposit successful: +2000000 VND. Current Balance: 12020000
+2026-06-11 22:34:39,460 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 22:35:24,293 - INFO - Deposit successful: +3000000 VND. Current Balance: 13000000
+2026-06-11 22:41:40,366 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 22:46:39,009 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 22:46:40,061 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 22:46:43,466 - ERROR - InvalidAmountError: Attempted to process -20000 VND
+2026-06-11 22:46:45,344 - INFO - Deposit successful: +2000000 VND. Current Balance: 12000000
+2026-06-11 22:47:02,444 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 22:47:03,107 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 22:47:05,586 - ERROR - InvalidAmountError: Attempted to process -2999 VND
+2026-06-11 22:47:13,932 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 22:47:17,066 - ERROR - Attempted to transfer 20000000 VND with balance 20000000 VND.
+2026-06-11 22:47:43,094 - INFO - Transfer successful: -3600000 VND to 0833402617. Current Balance: 8400000
+2026-06-11 22:48:09,860 - INFO - Deposit successful: +20000000 VND. Current Balance: 28400000
+2026-06-11 22:48:26,968 - WARNING - High value transaction detected: 15000000 VND to 0833402617
+2026-06-11 22:48:26,968 - INFO - Transfer successful: -15000000 VND to 0833402617. Current Balance: 13400000
+2026-06-11 23:00:11,932 - INFO - Balance checked. Current Balance: 10000000
+2026-06-11 23:00:31,703 - INFO - Deposit successful: +30000000 VND. Current Balance: 40000000
+2026-06-11 23:00:35,296 - INFO - Balance checked. Current Balance: 40000000
+2026-06-11 23:00:54,563 - WARNING - High value transaction detected: 30000000 VND to 3000000000
+2026-06-11 23:00:54,564 - INFO - Transfer successful: -30000000 VND to 3000000000. Current Balance: 10000000
+2026-06-11 23:00:58,369 - INFO - System shutdown
+2026-06-11 23:09:33,499 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 23:09:34,485 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 23:09:36,583 - ERROR - InvalidAmountError: Attempted to process -20000 VND.
+2026-06-11 23:09:37,402 - ERROR - ValueError: Invalid numeric input for deposit.
+2026-06-11 23:09:39,986 - INFO - Deposit successful: +2000000 VND. Current Balance: 2000000
+2026-06-11 23:09:48,164 - INFO - Deposit successful: +50000000 VND. Current Balance: 52000000
+2026-06-11 23:10:03,622 - INFO - Transfer successful: -2000000 VND to 0833402617. Current Balance: 50000000
+2026-06-11 23:10:15,986 - INFO - Transfer successful: -12000000 VND to 0833402617. Current Balance: 38000000
+2026-06-11 23:10:44,144 - ERROR - InsufficientBalanceError: Attempted to transfer 400000000 VND with balance 38000000 VND.
+2026-06-11 23:10:57,313 - INFO - Balance checked. Current Balance: 38000000
+2026-06-11 23:10:59,286 - INFO - System shutdown
